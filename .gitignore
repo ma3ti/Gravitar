@@ -1,0 +1,32 @@
+# Build output
+/build/
+build*/
+cmake-build-*/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Binaries
+*.o
+*.obj
+*.exe
+gravitar
+
+# Retired Windows project & redistributables (kept locally, not published)
+/legacy/
+
+# Claude Code local config
+.claude/
